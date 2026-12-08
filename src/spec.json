@@ -1,0 +1,265 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controllo mensile dei consumi degli edifici pubblici, con indicatori e andamento per struttura.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "quadro-consumi",
+      "title": "Quadro consumi",
+      "description": "Panoramica dei consumi mensili e delle variazioni per edificio.",
+      "metrics": [
+        {
+          "label": "Consumo del mese",
+          "value": "18.420 kWh"
+        },
+        {
+          "label": "Variazione mensile",
+          "value": "-4,8%"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Edifici in riduzione",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Mese",
+        "Consumo",
+        "Variazione",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "05/2025",
+          "2.840 kWh",
+          "-6,2%",
+          "In riduzione"
+        ],
+        [
+          "Scuola Vela",
+          "05/2025",
+          "3.120 kWh",
+          "+1,4%",
+          "Da verificare"
+        ],
+        [
+          "Biblioteca Nubi",
+          "05/2025",
+          "1.460 kWh",
+          "-3,1%",
+          "In riduzione"
+        ],
+        [
+          "Palestra Brina",
+          "05/2025",
+          "2.770 kWh",
+          "+2,8%",
+          "Da verificare"
+        ],
+        [
+          "Centro Riva",
+          "05/2025",
+          "1.980 kWh",
+          "-5,0%",
+          "In riduzione"
+        ],
+        [
+          "Archivio Sera",
+          "05/2025",
+          "1.310 kWh",
+          "-2,2%",
+          "In riduzione"
+        ],
+        [
+          "Scuola Mirto",
+          "05/2025",
+          "3.450 kWh",
+          "-7,3%",
+          "In riduzione"
+        ],
+        [
+          "Sala Quarzo",
+          "05/2025",
+          "1.490 kWh",
+          "+0,6%",
+          "Stabile"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Mese",
+        "Consumo",
+        "Variazione",
+        "Esito"
+      ]
+    },
+    {
+      "id": "andamento-mensile",
+      "title": "Andamento mensile",
+      "description": "Serie di consumi mensili per confrontare l'andamento aggregato e le singole strutture.",
+      "metrics": [
+        {
+          "label": "Mesi disponibili",
+          "value": "6"
+        },
+        {
+          "label": "Picco mensile",
+          "value": "21.360 kWh"
+        },
+        {
+          "label": "Mese del picco",
+          "value": "02/2025"
+        }
+      ],
+      "columns": [
+        "Mese",
+        "Consumo totale",
+        "Edificio",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "01/2025",
+          "20.840 kWh",
+          "Palazzo Lumo",
+          "In riduzione"
+        ],
+        [
+          "02/2025",
+          "21.360 kWh",
+          "Scuola Vela",
+          "Stabile"
+        ],
+        [
+          "03/2025",
+          "19.780 kWh",
+          "Biblioteca Nubi",
+          "In riduzione"
+        ],
+        [
+          "04/2025",
+          "19.350 kWh",
+          "Palestra Brina",
+          "In riduzione"
+        ],
+        [
+          "05/2025",
+          "18.420 kWh",
+          "Centro Riva",
+          "In riduzione"
+        ],
+        [
+          "06/2025",
+          "17.960 kWh",
+          "Archivio Sera",
+          "Stabile"
+        ],
+        [
+          "05/2025",
+          "3.450 kWh",
+          "Scuola Mirto",
+          "Da verificare"
+        ],
+        [
+          "05/2025",
+          "1.490 kWh",
+          "Sala Quarzo",
+          "Stabile"
+        ]
+      ],
+      "form": [
+        "Mese",
+        "Consumo totale",
+        "Edificio",
+        "Esito"
+      ]
+    },
+    {
+      "id": "dettaglio-edifici",
+      "title": "Dettaglio edifici",
+      "description": "Consumi recenti e stato di monitoraggio delle strutture.",
+      "metrics": [
+        {
+          "label": "Strutture registrate",
+          "value": "8"
+        },
+        {
+          "label": "Consumo medio",
+          "value": "2.303 kWh"
+        },
+        {
+          "label": "Da verificare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Consumo",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "2.840 kWh",
+          "In riduzione"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "3.120 kWh",
+          "Da verificare"
+        ],
+        [
+          "Biblioteca Nubi",
+          "Cultura",
+          "1.460 kWh",
+          "In riduzione"
+        ],
+        [
+          "Palestra Brina",
+          "Sport",
+          "2.770 kWh",
+          "Da verificare"
+        ],
+        [
+          "Centro Riva",
+          "Servizi",
+          "1.980 kWh",
+          "In riduzione"
+        ],
+        [
+          "Archivio Sera",
+          "Uffici",
+          "1.310 kWh",
+          "In riduzione"
+        ],
+        [
+          "Scuola Mirto",
+          "Istruzione",
+          "3.450 kWh",
+          "In riduzione"
+        ],
+        [
+          "Sala Quarzo",
+          "Cultura",
+          "1.490 kWh",
+          "Stabile"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Consumo",
+        "Esito"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
